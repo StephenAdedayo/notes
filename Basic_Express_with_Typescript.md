@@ -107,7 +107,9 @@ Modify your `package.json` file to add scripts for starting the server using `ts
 ```json
 "scripts": {
     "start": "tsx server.ts",
-    "server": "nodemon --exec tsx server.ts",
+    "start" : "node dist/server.js"
+    "server": "nodemon --exec tsx server.ts", "or",
+    "dev" : "tsx watch server.ts"
     "build": "tsc"
 }
 ```
